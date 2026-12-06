@@ -406,6 +406,7 @@ Genuinely awesome, widely-used GitHub repos built on GANs — usable code and to
 |:--|:--:|:--|
 | [TencentARC/GFPGAN](https://github.com/TencentARC/GFPGAN) | ![](https://img.shields.io/github/stars/TencentARC/GFPGAN?style=flat&label=%E2%AD%90&color=gold) | Practical real-world face restoration |
 | [jantic/DeOldify](https://github.com/jantic/DeOldify) | ![](https://img.shields.io/github/stars/jantic/DeOldify?style=flat&label=%E2%AD%90&color=gold) | Colorize and restore old photos and video *(archived)* |
+| [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) | Public | MCP server for searching arXiv generative model preprints, reading abstracts, and fetching citations |
 
 ### Foundational model code (official / canonical)
 | Repo | Stars | What it does |
